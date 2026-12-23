@@ -1,0 +1,5 @@
+# docker-stacks (vortex-julien) local ignores
+.env
+data/
+.vscode/
+.env.local
